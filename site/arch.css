@@ -189,3 +189,18 @@ body {
 /* Let wide children (code blocks, tables) scroll inside their box instead of widening the page column. */
 .detail-layout { grid-template-columns: minmax(0, 1fr) 280px; }
 @media (max-width: 850px) { .detail-layout { grid-template-columns: minmax(0, 1fr); } }
+
+/* Draft notice: shown on every page until REVIEW.md is cleared. */
+.draft-banner {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  padding: 0.7rem 1rem;
+  text-align: center;
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: #1a1408;
+  background: #f2b978;
+}
+.draft-banner strong { margin-right: 0.35rem; }
+.draft-banner a { color: inherit; text-decoration: underline; }
